@@ -23,6 +23,17 @@ https://www.dmhiop.com/* https://dmhiop.com/:splat 301!
 /reliable-substance-abuse-services.html /reliable-substance-abuse-treatments 301!
 
 # =====================================================
+# LEGACY INSURANCE PAGES
+# =====================================================
+
+/presbyterian /insurance-verification 301!
+/presbyterian.html /insurance-verification 301!
+/united-healthcare /insurance-verification 301!
+/united-healthcare.html /insurance-verification 301!
+/molina /insurance-verification 301!
+/molina.html /insurance-verification 301!
+
+# =====================================================
 # MAIN SERVICE PAGES
 # =====================================================
 
@@ -80,6 +91,7 @@ https://www.dmhiop.com/* https://dmhiop.com/:splat 301!
 # Content has been consolidated into the main blog page
 # =====================================================
 
+/blog/post /blog 301!
 /blog-balancing-work-family-iop.html /blog 301!
 /blog-dual-diagnosis-iop.html /blog 301!
 /blog-evidence-based-therapies.html /blog 301!
