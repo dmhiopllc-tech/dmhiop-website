@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Recovery Blog & Addiction Resources | Desert Mountain Healing IOP</title>
+
+  <meta name="description" content="Explore addiction recovery resources, relapse prevention strategies, treatment information, and practical guidance from Desert Mountain Healing IOP in Rio Rancho, New Mexico.">
+
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#1ba3bd">
+  <meta name="author" content="Desert Mountain Healing IOP">
+
+  <link rel="canonical" href="https://dmhiop.com/blog">
+  <link rel="icon" href="/__static/images/favicon/favicon.ico">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Recovery Resources & Insights | Desert Mountain Healing IOP">
+  <meta property="og:description" content="Practical recovery guidance, addiction education, and treatment resources for individuals and families.">
+  <meta property="og:url" content="https://dmhiop.com/blog">
+  <meta property="og:site_name" content="Desert Mountain Healing IOP">
+  <meta property="og:image" content="https://dmhiop.com/__static/images/og/dmh-iop-og-image.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+    {{SCHEMA}}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --teal: #1ba3bd;
+      --teal-dark: #117d91;
+      --teal-deep: #063743;
+      --gold: #ef8b22;
+      --ink: #17323a;
+      --text: #42565d;
+      --mist: #f5fafb;
+      --white: #ffffff;
+      --line: rgba(23,50,58,.12);
+      --shadow: 0 10px 30px rgba(18,56,66,.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Open Sans", Arial, sans-serif;
+      color: var(--ink);
+      background: white;
+      line-height: 1.7;
+    }
+
+    h1, h2, h3 {
+      font-family: "Merriweather", Georgia, serif;
+      line-height: 1.3;
+    }
+
+    a {
+      color: #0d697b;
+    }
+
+    a:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    button:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 4px;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    .blog-container {
+      width: min(1180px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    dmh-viop-promo,
+    dmh-header-nav {
+      display: block;
+    }
+
+    dmh-viop-promo {
+      height: 58px;
+    }
+
+    dmh-header-nav {
+      height: 148px;
+    }
+
+    .blog-hero {
+      padding: 80px 0;
+      color: white;
+      background: linear-gradient(
+        135deg,
+        var(--teal-deep),
+        #0d6475
+      );
+    }
+
+    .blog-hero h1 {
+      font-size: clamp(2.2rem, 5vw, 4rem);
+      max-width: 900px;
+      margin: 20px 0;
+    }
+
+    .blog-hero p {
+      max-width: 780px;
+      font-size: 1.15rem;
+      color: #e2f4f6;
+    }
+
+    .blog-eyebrow {
+      display: inline-block;
+      color: #0d697b;
+      font-size: .82rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .blog-hero .blog-eyebrow {
+      color: #bceef3;
+    }
+
+    .breadcrumb {
+      font-size: .9rem;
+      margin-bottom: 25px;
+    }
+
+    .breadcrumb a {
+      color: white;
+    }
+
+    .featured-section {
+      padding: 60px 0;
+      background: var(--mist);
+    }
+
+    .featured-card {
+      padding: clamp(25px, 5vw, 50px);
+      border-radius: 24px;
+      background: white;
+      border-left: 6px solid var(--gold);
+      box-shadow: var(--shadow);
+    }
+
+    .featured-card h2 {
+      color: var(--teal-deep);
+      font-size: clamp(1.6rem, 4vw, 2.6rem);
+    }
+
+    .featured-card p {
+      max-width: 850px;
+      color: var(--text);
+      font-size: 1.08rem;
+    }
+
+    .library-section {
+      padding: 65px 0;
+    }
+
+    .library-heading {
+      max-width: 750px;
+      margin-bottom: 30px;
+    }
+
+    .library-heading h2 {
+      color: var(--teal-deep);
+      font-size: clamp(1.8rem, 4vw, 2.7rem);
+    }
+
+    .library-heading p {
+      color: var(--text);
+    }
+
+    .blog-filters {
+      display: grid;
+      grid-template-columns: 2fr 1fr auto;
+      align-items: end;
+      gap: 16px;
+      padding: 24px;
+      background: var(--mist);
+      border-radius: 18px;
+      margin-bottom: 25px;
+    }
+
+    .blog-filters label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .blog-filters input,
+    .blog-filters select {
+      width: 100%;
+      min-height: 48px;
+      padding: 10px 14px;
+      font: inherit;
+      color: var(--ink);
+      background: white;
+      border: 1px solid #8ba5ab;
+      border-radius: 10px;
+    }
+
+    .clear-filters {
+      min-height: 48px;
+      padding: 10px 20px;
+      border: 1px solid #0d697b;
+      border-radius: 10px;
+      color: #0d697b;
+      background: white;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .article-count {
+      color: var(--text);
+      font-size: .92rem;
+      margin-bottom: 20px;
+    }
+
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .blog-card {
+      display: flex;
+      flex-direction: column;
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--teal);
+      border-radius: 18px;
+      background: white;
+      box-shadow: var(--shadow);
+      overflow-wrap: break-word;
+    }
+
+    .blog-card h3 {
+      color: var(--teal-deep);
+      font-size: 1.35rem;
+      margin: 15px 0;
+    }
+
+    .blog-card h3 a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .blog-card h3 a:hover {
+      text-decoration: underline;
+    }
+
+    .blog-card p {
+      color: var(--text);
+      margin-bottom: 22px;
+    }
+
+    .blog-category {
+      color: #0d697b;
+      font-size: .8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+    }
+
+    .blog-card .blog-meta {
+      color: var(--text);
+      font-size: .82rem;
+      margin-bottom: 15px;
+    }
+
+    .read-article {
+      display: inline-block;
+      margin-top: auto;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .blog-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 12px 24px;
+      border-radius: 30px;
+      background: #0d697b;
+      color: white;
+      font-weight: 700;
+      text-decoration: none;
+      margin: 5px;
+    }
+
+    .blog-button:hover {
+      background: var(--teal-deep);
+    }
+
+    .blog-button-gold {
+      background: var(--gold);
+      color: var(--ink);
+    }
+
+    .blog-button-gold:hover {
+      background: #ffb35c;
+    }
+
+    .no-results {
+      padding: 35px;
+      background: var(--mist);
+      border-radius: 16px;
+      text-align: center;
+    }
+
+    .about-resources {
+      padding: 50px 0;
+      background: var(--mist);
+    }
+
+    .about-resources h2 {
+      color: var(--teal-deep);
+    }
+
+    .about-resources p {
+      max-width: 850px;
+      color: var(--text);
+    }
+
+    .blog-cta {
+      padding: 65px 20px;
+      text-align: center;
+      color: white;
+      background: var(--teal-deep);
+    }
+
+    .blog-cta h2 {
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+    }
+
+    .blog-cta p {
+      max-width: 700px;
+      margin: 0 auto 25px;
+    }
+
+    @media (max-width: 950px) {
+      .blog-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 768px) {
+      dmh-viop-promo {
+        height: 124px;
+      }
+
+      dmh-header-nav {
+        height: 270px;
+      }
+
+      .blog-container {
+        width: calc(100% - 30px);
+      }
+
+      .blog-hero {
+        padding: 45px 0;
+      }
+
+      .blog-grid,
+      .blog-filters {
+        grid-template-columns: 1fr;
+      }
+
+      .featured-section,
+      .library-section {
+        padding: 40px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <dmh-viop-promo></dmh-viop-promo>
+  <dmh-header-nav></dmh-header-nav>
+
+  <main>
+
+    <section class="blog-hero">
+      <div class="blog-container">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a> /
+          <span aria-current="page">Recovery Blog</span>
+        </nav>
+
+        <span class="blog-eyebrow">
+          Education. Encouragement. Recovery.
+        </span>
+
+        <h1>Recovery Resources &amp; Insights</h1>
+
+        <p>
+          Recovery is a journey of learning, growth,
+          and rebuilding. Explore practical strategies,
+          addiction education, treatment information,
+          and encouragement for individuals and families
+          navigating recovery.
+        </p>
+
+      </div>
+    </section>
+
+    <section class="featured-section"
+             aria-label="Featured recovery article">
+      <div class="blog-container">
+
+        {{FEATURED_ARTICLE}}
+
+      </div>
+    </section>
+
+    <section class="library-section" id="articles">
+      <div class="blog-container">
+
+        <div class="library-heading">
+          <span class="blog-eyebrow">
+            Explore our resources
+          </span>
+
+          <h2>Recovery Article Library</h2>
+
+          <p>
+            Find helpful information about addiction,
+            treatment, relapse prevention, emotional
+            wellness, and building a healthier life
+            in recovery.
+          </p>
+        </div>
+
+        <div class="blog-filters" id="blog-filters" hidden>
+
+          <div>
+            <label for="article-search">
+              Search articles
+            </label>
+
+            <input type="search"
+                   id="article-search"
+                   placeholder="Search recovery topics...">
+          </div>
+
+          <div>
+            <label for="article-category">
+              Filter by category
+            </label>
+
+            <select id="article-category">
+              <option value="">All categories</option>
+              {{CATEGORY_OPTIONS}}
+            </select>
+          </div>
+
+          <button type="button"
+                  class="clear-filters"
+                  id="clear-filters">
+            Clear filters
+          </button>
+
+        </div>
+
+        <p class="article-count"
+           id="article-count"
+           role="status"
+           aria-live="polite">
+        </p>
+
+        <div class="blog-grid" id="blog-grid">
+
+          {{ARTICLE_CARDS}}
+
+        </div>
+
+        <div class="no-results"
+             id="no-results"
+             hidden>
+          <h3>No matching articles</h3>
+          <p>Try another search or select a different category.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="about-resources">
+      <div class="blog-container">
+
+        <h2>Supporting Recovery Beyond Treatment</h2>
+
+        <p>
+          Desert Mountain Healing IOP is a locally owned
+          outpatient addiction treatment center in Rio
+          Rancho, New Mexico, serving Albuquerque and
+          surrounding communities.
+        </p>
+
+        <p>
+          Our recovery resources are designed to help
+          individuals and families better understand
+          addiction, develop practical coping skills,
+          and make informed decisions about treatment
+          and long-term recovery.
+        </p>
+
+        <p>
+          These articles are educational and are not a
+          substitute for individualized medical advice,
+          diagnosis, or treatment.
+        </p>
+
+        <a href="/team">Meet our team</a>
+        &nbsp; | &nbsp;
+        <a href="/iop-benefits">Learn about IOP</a>
+        &nbsp; | &nbsp;
+        <a href="/faq">Frequently asked questions</a>
+
+      </div>
+    </section>
+
+    <section class="blog-cta">
+
+      <h2>Recovery Begins Here. Hope Starts Today.</h2>
+
+      <p>
+        If you or someone you love is struggling with
+        substance use, our team is here to help you
+        understand your treatment options.
+      </p>
+
+      <a class="blog-button blog-button-gold"
+         href="/insurance-verification">
+        Verify Your Insurance
+      </a>
+
+      <a class="blog-button"
+         href="tel:+15052700840">
+        Call (505) 270-0840
+      </a>
+
+      <a class="blog-button"
+         href="/contact-us">
+        Contact Our Team
+      </a>
+
+    </section>
+
+  </main>
+
+  <dmh-footer></dmh-footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const filters =
+        document.getElementById("blog-filters");
+
+      const search =
+        document.getElementById("article-search");
+
+      const category =
+        document.getElementById("article-category");
+
+      const clear =
+        document.getElementById("clear-filters");
+
+      const count =
+        document.getElementById("article-count");
+
+      const noResults =
+        document.getElementById("no-results");
+
+      const cards = Array.from(
+        document.querySelectorAll("#blog-grid .blog-card")
+      );
+
+      function filterArticles() {
+        const query = search.value.trim().toLowerCase();
+        const selected = category.value.toLowerCase();
+
+        let visible = 0;
+
+        cards.forEach(function (card) {
+          const text = card.textContent.toLowerCase();
+
+          const cardCategory =
+            (card.dataset.category || "").toLowerCase();
+
+          const matchesSearch =
+            !query || text.includes(query);
+
+          const matchesCategory =
+            !selected || cardCategory === selected;
+
+          const show = matchesSearch && matchesCategory;
+
+          card.hidden = !show;
+
+          if (show) {
+            visible++;
+          }
+        });
+
+        count.textContent =
+          "Showing " + visible + " of " +
+          cards.length + " articles";
+
+        noResults.hidden = visible !== 0;
+      }
+
+      search.addEventListener("input", filterArticles);
+      category.addEventListener("change", filterArticles);
+
+      clear.addEventListener("click", function () {
+        search.value = "";
+        category.value = "";
+        filterArticles();
+        search.focus();
+      });
+
+      filters.hidden = false;
+      filterArticles();
+
+    })();
+  </script>
+
+  <script src="/components/dmh-components.js"></script>
+
+</body>
+</html>
