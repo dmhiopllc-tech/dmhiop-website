@@ -1,0 +1,174 @@
+<style>
+  .dmh-blog-section {
+    padding: 80px 0;
+    background: #f5fafb;
+  }
+
+  .dmh-blog-heading {
+    max-width: 800px;
+    margin: 0 auto 40px;
+    text-align: center;
+  }
+
+  .dmh-blog-heading p {
+    color: #42565d;
+    font-size: 1.08rem;
+  }
+
+  .dmh-blog-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr 1fr;
+    gap: 24px;
+    align-items: stretch;
+  }
+
+  .dmh-blog-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 28px;
+    border: 1px solid rgba(6,55,67,.12);
+    border-top: 4px solid #1ba3bd;
+    border-radius: 20px;
+    background: #ffffff;
+    box-shadow: 0 10px 30px rgba(18,56,66,.08);
+    overflow-wrap: break-word;
+  }
+
+  .dmh-blog-card.is-featured {
+    border-top-color: #ef8b22;
+    background: linear-gradient(
+      145deg,
+      #ffffff,
+      #fef8f0
+    );
+  }
+
+  .dmh-blog-card h3 {
+    color: #063743;
+    font-size: 1.35rem;
+    line-height: 1.4;
+    margin: 15px 0;
+  }
+
+  .dmh-blog-card h3 a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .dmh-blog-card h3 a:hover {
+    text-decoration: underline;
+  }
+
+  .dmh-blog-card p {
+    color: #42565d;
+    margin-bottom: 22px;
+    font-size: .98rem;
+  }
+
+  .dmh-blog-label {
+    display: inline-block;
+    align-self: flex-start;
+    padding: 6px 12px;
+    border-radius: 30px;
+    background: #e4f5f8;
+    color: #0d697b;
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+  }
+
+  .dmh-blog-card.is-featured .dmh-blog-label {
+    background: #fce8ce;
+    color: #80501d;
+  }
+
+  .dmh-blog-read {
+    display: inline-block;
+    margin-top: auto;
+    color: #0d697b;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  .dmh-blog-section a:focus-visible {
+    outline: 3px solid #ef8b22;
+    outline-offset: 4px;
+  }
+
+  .dmh-blog-actions {
+    margin-top: 35px;
+    text-align: center;
+  }
+
+  @media (max-width: 950px) {
+    .dmh-blog-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dmh-blog-card.is-featured {
+      grid-column: 1 / -1;
+    }
+  }
+
+  @media (max-width: 760px) {
+    .dmh-blog-section {
+      padding: 55px 0;
+    }
+
+    .dmh-blog-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .dmh-blog-card {
+      padding: 24px;
+    }
+  }
+</style>
+
+<section class="dmh-blog-section"
+         id="recovery-resources"
+         aria-labelledby="dmh-blog-title">
+
+  <div class="container">
+
+    <div class="dmh-blog-heading">
+
+      <span class="eyebrow">
+        Education. Encouragement. Recovery.
+      </span>
+
+      <h2 id="dmh-blog-title">
+        Recovery Resources &amp; Insights
+      </h2>
+
+      <p>
+        Recovery continues beyond the treatment room.
+        Explore helpful articles, practical coping
+        strategies, addiction education, and guidance
+        for individuals and families navigating recovery.
+      </p>
+
+    </div>
+
+    <div class="dmh-blog-grid">
+
+      {{FEATURED_CARD}}
+
+      {{RECENT_CARDS}}
+
+    </div>
+
+    <div class="dmh-blog-actions">
+
+      <a class="btn btn-primary" href="/blog">
+        Explore All Recovery Articles
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
