@@ -499,11 +499,9 @@ redirects = redirects.replace(
 
 const blogRedirects = [
   "# DMH-BLOG-REDIRECTS-START",
-  ...articles.flatMap(article => [
-    article.url + ".html " + article.url + " 301!",
-    article.url + "/ " + article.url + " 301!",
-    article.url + " " + article.url + ".html 200"
-  ]),
+  ...articles.map(article =>
+    article.url + ".html " + article.url + " 301!"
+  ),
   "# DMH-BLOG-REDIRECTS-END"
 ].join("\n");
 
