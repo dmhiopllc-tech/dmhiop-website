@@ -87,17 +87,40 @@ https://www.dmhiop.com/* https://dmhiop.com/:splat 301!
 /sms-terms.html /terms-of-service 301!
 
 # =====================================================
-# OLD BLOG URLS
-# Content has been consolidated into the main blog page
+# LEGACY BLOG URLS
+# Redirect old articles directly to their new locations
 # =====================================================
 
 /blog/post /blog 301!
-/blog-balancing-work-family-iop.html /blog 301!
-/blog-dual-diagnosis-iop.html /blog 301!
-/blog-evidence-based-therapies.html /blog 301!
-/blog-first-week-iop.html /blog 301!
-/blog-iop-cost-insurance.html /blog 301!
-/blog-iop-vs-residential.html /blog 301!
-/blog-life-after-iop.html /blog 301!
-/blog-signs-need-iop.html /blog 301!
-/blog-why-choose-dmh-iop.html /blog 301!
+
+/blog-balancing-work-family-iop.html /blog/balancing-work-family-iop 301!
+/blog-balancing-work-family-iop /blog/balancing-work-family-iop 301!
+
+/blog-dual-diagnosis-iop.html /blog/understanding-dual-diagnosis 301!
+/blog-dual-diagnosis-iop /blog/understanding-dual-diagnosis 301!
+
+/blog-evidence-based-therapies.html /blog/evidence-based-addiction-therapies 301!
+/blog-evidence-based-therapies /blog/evidence-based-addiction-therapies 301!
+
+/blog-first-week-iop.html /blog/first-week-of-iop 301!
+/blog-first-week-iop /blog/first-week-of-iop 301!
+
+/blog-iop-cost-insurance.html /blog/iop-cost-new-mexico 301!
+/blog-iop-cost-insurance /blog/iop-cost-new-mexico 301!
+
+/blog-iop-vs-residential.html /blog/iop-vs-residential-treatment 301!
+/blog-iop-vs-residential /blog/iop-vs-residential-treatment 301!
+
+/blog-life-after-iop.html /blog/life-after-iop 301!
+/blog-life-after-iop /blog/life-after-iop 301!
+
+/blog-signs-need-iop.html /blog/signs-you-need-addiction-treatment 301!
+/blog-signs-need-iop /blog/signs-you-need-addiction-treatment 301!
+
+/blog-why-choose-dmh-iop.html /blog/why-choose-desert-mountain-healing 301!
+/blog-why-choose-dmh-iop /blog/why-choose-desert-mountain-healing 301!
+
+# =====================================================
+# NEW BLOG ARTICLE REDIRECTS
+# Automatically generated during the Netlify build
+# =====================================================
