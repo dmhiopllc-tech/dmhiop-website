@@ -1,11 +1,17 @@
+
 # Netlify Configuration for Desert Mountain Healing IOP
 # Redirects are managed separately in the _redirects file.
 
+# =====================================================
+# AUTOMATED WEBSITE BUILD
+# =====================================================
+
 [build]
+  command = "node scripts/build-blog.js"
   publish = "."
 
 [build.environment]
-  NODE_VERSION = "18"
+  NODE_VERSION = "22"
 
 
 # =====================================================
@@ -65,3 +71,42 @@
 
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
+
+
+# =====================================================
+# INTERNAL BLOG FILES - SEARCH ENGINE PROTECTION
+# =====================================================
+
+[[headers]]
+  for = "/blog-content/*"
+
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+
+[[headers]]
+  for = "/scripts/*"
+
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+
+[[headers]]
+  for = "/components/blog-template.html"
+
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+
+[[headers]]
+  for = "/components/blog-library-template.html"
+
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+
+[[headers]]
+  for = "/components/featured-blog.html"
+
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
