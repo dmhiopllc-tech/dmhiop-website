@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>{{TITLE}} | Desert Mountain Healing IOP</title>
+  <meta name="description" content="{{DESCRIPTION}}">
+  <meta name="author" content="{{AUTHOR}}">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#1ba3bd">
+
+  <link rel="canonical" href="{{CANONICAL}}">
+  <link rel="icon" href="/__static/images/favicon/favicon.ico">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:url" content="{{CANONICAL}}">
+  <meta property="og:site_name" content="Desert Mountain Healing IOP">
+  <meta property="og:image" content="https://dmhiop.com/__static/images/og/dmh-iop-og-image.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{TITLE}}">
+  <meta name="twitter:description" content="{{DESCRIPTION}}">
+  <meta name="twitter:image" content="https://dmhiop.com/__static/images/og/dmh-iop-og-image.png">
+
+  <script type="application/ld+json">
+    {{SCHEMA}}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --teal: #1ba3bd;
+      --teal-dark: #117d91;
+      --teal-deep: #063743;
+      --gold: #ef8b22;
+      --ink: #17323a;
+      --text: #42565d;
+      --mist: #f5fafb;
+      --white: #ffffff;
+      --line: rgba(23,50,58,.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Open Sans", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.8;
+    }
+
+    h1, h2, h3 {
+      font-family: "Merriweather", Georgia, serif;
+      line-height: 1.3;
+    }
+
+    a {
+      color: #0d697b;
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 4px;
+    }
+
+    .blog-container {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    dmh-viop-promo,
+    dmh-header-nav {
+      display: block;
+    }
+
+    dmh-viop-promo {
+      height: 58px;
+    }
+
+    dmh-header-nav {
+      height: 148px;
+    }
+
+    .article-hero {
+      padding: 65px 0;
+      color: white;
+      background: linear-gradient(
+        135deg,
+        var(--teal-deep),
+        #0d6475
+      );
+    }
+
+    .article-hero h1 {
+      max-width: 950px;
+      font-size: clamp(2rem, 4.5vw, 3.5rem);
+      margin: 20px 0;
+    }
+
+    .article-hero p {
+      max-width: 850px;
+      font-size: 1.12rem;
+      color: #e2f4f6;
+    }
+
+    .breadcrumb {
+      font-size: .9rem;
+      margin-bottom: 24px;
+    }
+
+    .breadcrumb a {
+      color: white;
+    }
+
+    .article-category {
+      display: inline-block;
+      padding: 6px 15px;
+      border: 1px solid rgba(255,255,255,.4);
+      border-radius: 30px;
+      color: #d5f5fa;
+      font-size: .85rem;
+      font-weight: 700;
+    }
+
+    .article-meta {
+      margin-top: 20px;
+      font-size: .9rem;
+      color: #d5f5fa;
+    }
+
+    .article-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: 50px;
+      padding: 60px 0;
+      align-items: start;
+    }
+
+    .article-content {
+      font-size: 1.06rem;
+      color: var(--text);
+      overflow-wrap: break-word;
+    }
+
+    .article-content h2 {
+      color: var(--teal-deep);
+      font-size: 1.65rem;
+      margin: 36px 0 16px;
+    }
+
+    .article-content h2:first-child {
+      margin-top: 0;
+    }
+
+    .article-content p {
+      margin: 0 0 20px;
+    }
+
+    .article-content li {
+      margin-bottom: 10px;
+    }
+
+    .sidebar-card {
+      background: var(--mist);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 25px;
+      margin-bottom: 25px;
+    }
+
+    .sidebar-card h2 {
+      font-size: 1.2rem;
+      color: var(--teal-deep);
+      margin-top: 0;
+    }
+
+    .sidebar-card ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .sidebar-card li {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .sidebar-card li:last-child {
+      border-bottom: none;
+    }
+
+    .sidebar-card a {
+      font-weight: 600;
+    }
+
+    .blog-button {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 48px;
+      padding: 12px 24px;
+      border-radius: 30px;
+      background: #0d697b;
+      color: white;
+      font-weight: 700;
+      text-decoration: none;
+      margin: 5px 0;
+    }
+
+    .blog-button:hover {
+      background: var(--teal-deep);
+    }
+
+    .blog-button-gold {
+      background: var(--gold);
+      color: #17323a;
+    }
+
+    .blog-button-gold:hover {
+      background: #ffb35c;
+    }
+
+    .article-disclaimer {
+      margin-top: 40px;
+      padding: 20px;
+      background: var(--mist);
+      border-left: 4px solid var(--teal);
+      font-size: .9rem;
+    }
+
+    .article-cta {
+      background: var(--teal-deep);
+      color: white;
+      padding: 55px 20px;
+      text-align: center;
+    }
+
+    .article-cta h2 {
+      font-size: clamp(1.7rem, 4vw, 2.5rem);
+      color: white;
+    }
+
+    .article-cta p {
+      max-width: 700px;
+      margin: 0 auto 25px;
+    }
+
+    .article-cta .blog-button {
+      margin: 5px;
+    }
+
+    .back-to-blog {
+      display: inline-block;
+      margin-top: 30px;
+      font-weight: 700;
+    }
+
+    @media (max-width: 850px) {
+      .article-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      dmh-viop-promo {
+        height: 124px;
+      }
+
+      dmh-header-nav {
+        height: 270px;
+      }
+
+      .article-hero {
+        padding: 40px 0;
+      }
+
+      .article-layout {
+        padding: 35px 0;
+      }
+
+      .blog-container {
+        width: calc(100% - 30px);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <dmh-viop-promo></dmh-viop-promo>
+  <dmh-header-nav></dmh-header-nav>
+
+  <main>
+
+    <header class="article-hero">
+      <div class="blog-container">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a> /
+          <a href="/blog">Recovery Blog</a> /
+          <span aria-current="page">Article</span>
+        </nav>
+
+        <span class="article-category">
+          {{CATEGORY}}
+        </span>
+
+        <h1>{{TITLE}}</h1>
+
+        <p>{{DESCRIPTION}}</p>
+
+        <div class="article-meta">
+          By {{AUTHOR}}
+          {{DATE_DISPLAY}}
+        </div>
+
+      </div>
+    </header>
+
+    <div class="blog-container article-layout">
+
+      <article class="article-content">
+
+        {{ARTICLE_CONTENT}}
+
+        <div class="article-disclaimer">
+          <strong>Educational information:</strong>
+          This article is intended for general education
+          and recovery support. It is not a substitute
+          for individualized medical advice, diagnosis,
+          or treatment.
+        </div>
+
+        <a class="back-to-blog" href="/blog">
+          &larr; Back to Recovery Resources
+        </a>
+
+      </article>
+
+      <aside aria-label="Additional recovery resources">
+
+        <div class="sidebar-card">
+          <h2>Related Resources</h2>
+          <ul>
+            {{RELATED_LINKS}}
+          </ul>
+        </div>
+
+        <div class="sidebar-card">
+          <h2>Ready to Take the First Step?</h2>
+
+          <p>
+            Our team is here to help you understand
+            your treatment options.
+          </p>
+
+          <a class="blog-button" href="tel:+15052700840">
+            Call (505) 270-0840
+          </a>
+
+          <a class="blog-button" href="/insurance-verification">
+            Verify Insurance
+          </a>
+
+          <a class="blog-button" href="/contact-us">
+            Contact Our Team
+          </a>
+        </div>
+
+      </aside>
+
+    </div>
+
+    <section class="article-cta">
+
+      <h2>Recovery Begins Here. Hope Starts Today.</h2>
+
+      <p>
+        Desert Mountain Healing IOP provides compassionate
+        outpatient addiction treatment in Rio Rancho,
+        serving Albuquerque and surrounding communities.
+      </p>
+
+      <a class="blog-button blog-button-gold"
+         href="/insurance-verification">
+        Verify Your Insurance
+      </a>
+
+      <a class="blog-button"
+         href="tel:+15052700840">
+        Call Our Team
+      </a>
+
+    </section>
+
+  </main>
+
+  <dmh-footer></dmh-footer>
+
+  <script src="/components/dmh-components.js"></script>
+
+</body>
+</html>
