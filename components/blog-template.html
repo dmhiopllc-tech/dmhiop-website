@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -96,6 +95,8 @@
        ========================================= */
 
     .article-hero {
+      position: relative;
+      top: auto;
       padding: 24px 0;
       color: white;
       background: linear-gradient(
@@ -405,6 +406,11 @@
         padding: 28px 15px;
       }
     }
+    /* Allow the shared navigation to scroll with article pages. */
+    dmh-header-nav header {
+      position: relative !important;
+      top: auto !important;
+    }
   </style>
 </head>
 
@@ -415,7 +421,7 @@
 
   <main>
 
-    <header class="article-hero">
+    <section class="article-hero">
       <div class="blog-container">
 
         <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -438,7 +444,7 @@
         </div>
 
       </div>
-    </header>
+    </section>
 
     <div class="blog-container article-layout">
 
