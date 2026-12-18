@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>HIPAA Notice of Privacy Practices | Desert Mountain Healing IOP</title>
-  <meta name="description" content="HIPAA Notice of Privacy Practices for Desert Mountain Healing IOP. Learn about your health information rights and how we protect your privacy.">
+  <title>HIPAA &amp; Part 2 Notice of Privacy Practices | Desert Mountain Healing IOP</title>
+  <meta name="description" content="HIPAA and 42 CFR Part 2 Notice of Privacy Practices for Desert Mountain Healing IOP LLC. Learn about your health information rights, confidentiality, and how to file a complaint.">
   <meta name="robots" content="noindex, follow">
-  <link rel="canonical" href="https://dmhiop.com/hipaa-notice.html">
+  <link rel="canonical" href="https://dmhiop.com/hipaa-notice">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -83,7 +83,7 @@
     .topbar-inner::before{content:"🌅";font-size:1.1rem}
 
     header{
-      position:sticky;
+      position:relative;
       top:0;
       z-index:1000;
       background:rgba(255,255,255,.97);
@@ -169,7 +169,7 @@
       visibility:hidden;
       transition:var(--transition);
     }
-    .nav-item:hover .dropdown{
+    .nav-item:hover .dropdown, .nav-item:focus-within .dropdown{
       opacity:1;
       visibility:visible;
     }
@@ -219,14 +219,14 @@
 
     .page-hero{
       position:relative;
-      min-height:420px;
+      min-height:220px;
       isolation:isolate;
       overflow:hidden;
       color:#fff;
       background:
         linear-gradient(90deg,rgba(4,32,39,.88) 0%,rgba(4,32,39,.65) 45%,rgba(4,32,39,.15) 78%,rgba(4,32,39,.25) 100%),
-        url("https://raw.githubusercontent.com/dmhiopllc-tech/dmhiop-website/main/__static/images/hero/sunrise.png") center center / cover no-repeat;
-      padding:5rem 2rem;
+        url("/__static/images/hero/sunrise-optimized.png") center center / cover no-repeat;
+      padding:2.5rem 1rem;
       text-align:center;
       display:flex;
       flex-direction:column;
@@ -287,6 +287,29 @@
       color:white;
     }
 
+    .legal-content a{color:#0d697b;text-decoration:underline;overflow-wrap:anywhere}
+    a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+    .legal-content h2{font-size:clamp(1.5rem,3vw,2rem)}
+    .legal-content h3{font-size:1.18rem}
+    .notice-box{padding:1.2rem 1.5rem;overflow-wrap:anywhere}
+    .notice-box h2{margin-top:0;font-size:1.35rem}
+    .notice-box p:last-child{margin-bottom:0}
+    .notice-links{display:flex;flex-wrap:wrap;gap:.6rem 1.3rem;padding:1rem 0;margin:1rem 0;border-block:1px solid var(--line)}
+    .notice-links a{font-weight:700}
+    .contact-card{background:var(--mist);padding:1.2rem 1.5rem;margin:1rem 0;border:1px solid var(--line);border-radius:12px}
+    .contact-card h3{margin-top:0}
+    address{font-style:normal;color:var(--text);overflow-wrap:anywhere;margin-bottom:1rem}
+    @media print{
+      .topbar,body>header,.page-hero,footer,.notice-links{display:none!important}
+      .container,.legal-content{width:100%;max-width:none}
+      .content-section{padding:0}
+      body{font-size:11pt;color:#000}
+      p,li,address{color:#000}
+      h2,h3{color:#000;break-after:avoid}
+      .notice-box,.contact-card{background:#fff;border:1px solid #888;break-inside:avoid}
+      a{color:#000!important}
+    }
+
     @media(max-width:1080px){
       .header-container{flex-direction:column;gap:1.5rem}
       .header-right{width:100%;flex-direction:column;gap:1.5rem}
@@ -298,6 +321,14 @@
       .topbar{padding:.6rem 1rem;font-size:.85rem}
       .header-container{padding:.8rem 1rem}
       .logo img{width:56px;height:56px}
+      .logo{min-width:0;max-width:100%;font-size:.85rem}
+      .header-cta{flex-wrap:wrap}
+      .page-hero{min-height:0;padding:2rem 0}
+      .page-hero h1{font-size:clamp(1.65rem,6.5vw,2.5rem)}
+      .dropdown{left:0;transform:none;max-width:calc(100vw - 26px)}
+      .nav-item:last-child .dropdown{left:auto;right:0}
+      .notice-box{padding:1rem}
+      .notice-box ul{margin-left:1.1rem}
       .container{width:min(100% - 26px,var(--max))}
       .section{padding:72px 0}
       .content-section{padding:48px 0}
@@ -314,7 +345,7 @@
 <header>
 <div class="header-container">
 <a aria-label='Desert Mountain Healing IOP - Home' class='logo' href='/'>
-<img src="/dmh-logo (1).png" alt="Desert Mountain Healing IOP Logo"/>
+<img src="/dmh-logo-optimized.webp" width="70" height="70" alt="Desert Mountain Healing IOP Logo"/>
 <span>Desert Mountain Healing IOP</span>
 </a>
 
@@ -363,107 +394,152 @@
   <main>
     <section class="page-hero">
       <div class="container">
-        <h1>HIPAA Notice of Privacy Practices</h1>
-        <p>Understanding your health information rights</p>
+        <h1>HIPAA &amp; Part 2 Notice of Privacy Practices</h1>
+        <p>Your health information, confidentiality rights, and our responsibilities</p>
       </div>
     </section>
 
     <section class="content-section">
       <div class="container legal-content">
-        <p class="last-updated">Effective Date: January 1, 2026</p>
+        <p class="last-updated">Effective Date: December 18, 2026</p>
 
         <div class="notice-box">
-          <h3>THIS NOTICE DESCRIBES HOW MEDICAL INFORMATION ABOUT YOU MAY BE USED AND DISCLOSED AND HOW YOU CAN GET ACCESS TO THIS INFORMATION. PLEASE REVIEW IT CAREFULLY.</h3>
+          <h2>Notice of Privacy Practices of Desert Mountain Healing IOP LLC</h2>
+          <p><strong>THIS NOTICE DESCRIBES HOW MEDICAL INFORMATION ABOUT YOU MAY BE USED AND DISCLOSED AND HOW YOU CAN GET ACCESS TO THIS INFORMATION. PLEASE REVIEW IT CAREFULLY.</strong></p>
+          <p><strong>This notice describes:</strong></p>
+          <ul>
+            <li>HOW HEALTH INFORMATION ABOUT YOU MAY BE USED AND DISCLOSED</li>
+            <li>YOUR RIGHTS WITH RESPECT TO YOUR HEALTH INFORMATION</li>
+            <li>HOW TO FILE A COMPLAINT CONCERNING A VIOLATION OF THE PRIVACY OR SECURITY OF YOUR HEALTH INFORMATION, OR OF YOUR RIGHTS CONCERNING YOUR INFORMATION</li>
+          </ul>
+          <p><strong>YOU HAVE A RIGHT TO A COPY OF THIS NOTICE (IN PAPER OR ELECTRONIC FORM) AND TO DISCUSS IT WITH SEAN ROBERTS, PRIVACY OFFICER, AT <a href="tel:+15052700840">(505) 270-0840</a> AND <a href="mailto:sean_roberts@dmhiop.com">sean_roberts@dmhiop.com</a> IF YOU HAVE ANY QUESTIONS.</strong></p>
         </div>
 
-        <h2>Our Commitment to Your Privacy</h2>
-        <p>Desert Mountain Healing IOP is committed to protecting the privacy of your health information. We are required by law to:</p>
-        <ul>
-          <li>Maintain the privacy of your protected health information (PHI)</li>
-          <li>Provide you with this notice of our legal duties and privacy practices</li>
-          <li>Follow the terms of the notice currently in effect</li>
-          <li>Notify you if we are unable to agree to a requested restriction</li>
-          <li>Accommodate reasonable requests to communicate health information by alternative means or locations</li>
-        </ul>
+        <p>This combined notice explains the privacy practices of Desert Mountain Healing IOP LLC (DMHIOP) under the federal Health Insurance Portability and Accountability Act (HIPAA), the federal confidentiality law for substance use disorder records (42 U.S.C. § 290dd-2 and 42 CFR Part 2), and applicable New Mexico law. It applies to health information we maintain in connection with our services. Federal law gives special protection to records that identify you as a person who has sought or received substance use disorder services (Part 2 records). Those protections continue after you leave treatment.</p>
 
-        <h2>How We May Use and Disclose Your Health Information</h2>
-        
+        <nav class="notice-links" aria-label="Notice sections">
+          <a href="#rights">Your rights</a>
+          <a href="#consent">Consent and choices</a>
+          <a href="#disclosures">Uses and disclosures</a>
+          <a href="#legal">Court and legal protections</a>
+          <a href="#state">New Mexico protections</a>
+          <a href="#complaints">Complaints and contact</a>
+        </nav>
+
+        <h2 id="rights">Your Rights</h2>
+        <p>Contact our Privacy Officer using the information below for help exercising these rights, including obtaining any necessary forms. We will verify your identity and the authority of anyone acting for you before releasing information, as required by law.</p>
+
+        <h3>Access and copies of your records</h3>
+        <p>You may inspect or request a paper or electronic copy of your health records, subject to applicable legal exceptions. We will generally respond to a HIPAA access request within 30 days and may charge only a permitted, reasonable, cost-based fee. If we deny access, we will explain the applicable reason and any available review rights as required by law. You may access your Part 2 records as permitted by 42 CFR § 2.23.</p>
+
+        <h3>Corrections and amendments</h3>
+        <p>If information in your record is inaccurate or incomplete, you may request a correction. If we deny a HIPAA amendment request, we will give you an explanation in writing, generally within 60 days, and explain your right to submit a statement of disagreement. When New Mexico law applies, you may also submit reasonable clarifying or corrective statements for inclusion in your record.</p>
+
+        <h3>Confidential communications</h3>
+        <p>You may ask us to communicate with you at an alternate address, telephone number, or through another reasonable method. We will accommodate reasonable requests. Let us know if leaving a message or contacting you in a particular way could create a privacy or safety concern.</p>
+
+        <h3>Restrictions on uses and disclosures</h3>
+        <p>You may request that we limit how we use or disclose your health information for treatment, payment, or health care operations, including disclosures of Part 2 records under an earlier consent. Except where required by law, we do not have to accept all requests. If we agree, we will honor the restriction, subject to legal exceptions such as emergency treatment.</p>
+        <p>If you pay for a particular service or item in full yourself, you may request that we not disclose information about that service or item to your health plan for payment or health care operations. We must honor the request if the information relates solely to that fully paid service or item and disclosure is not required by law.</p>
+
+        <h3>Accounting of disclosures</h3>
+        <p>You may request an accounting of disclosures under HIPAA covering the preceding six years, subject to legal exclusions such as many disclosures for treatment, payment, and health care operations, or those you authorized. The first HIPAA accounting within a 12-month period is free; a permitted cost-based fee may apply to additional requests after advance notice.</p>
+        <p>Part 2 also provides for an accounting of consent-based disclosures during the preceding three years under 42 CFR § 2.25, including treatment, payment, and operations disclosures made through an electronic health record and other covered consent-based disclosures. The federal compliance date for this expanded accounting right is to be set in coordination with the corresponding HIPAA accounting requirement. Contact us to discuss what information is currently available. If you consented to disclosure through a qualifying intermediary, you may request from that intermediary a list of disclosures to its participants during the preceding three years under 42 CFR § 2.24.</p>
+
+        <h3>Copies of the notice and help understanding it</h3>
+        <p>You can obtain this notice electronically or on paper, free of charge, even if you previously chose electronic delivery. Copies are available in our office, on this website, and upon request. Our Privacy Officer is available to explain this notice and answer your questions.</p>
+
+        <h3>A person authorized to act for you</h3>
+        <p>A legally authorized personal representative may exercise applicable privacy rights on your behalf. We will confirm that person's authority under the relevant law, including any special Part 2 requirements, before acting on their requests.</p>
+
+        <h2 id="consent">Your Consent and Choices</h2>
+        <h3>Consent for treatment, payment and health care operations</h3>
+        <p>For most uses and disclosures of Part 2 records, your written consent is required unless a specific legal exception applies. You may sign a single consent allowing future uses and disclosures for treatment, payment, and health care operations (TPO). You may also authorize more limited disclosures. For example, you may authorize us to send treatment information to another provider to coordinate care or to send information to your insurer to obtain payment. Limiting consent may affect arrangements for care or payment; we can discuss your options with you.</p>
+        <p>Part 2 records disclosed under a valid TPO consent to a Part 2 program, HIPAA-covered entity, or business associate may be shared again without additional written consent to the extent HIPAA and other applicable law permit. Part 2's restrictions on using records in proceedings against you continue to apply.</p>
+
+        <h3>Other consent and authorization requirements</h3>
+        <p>We will obtain your written consent or authorization for uses and disclosures not described in this notice, unless applicable law requires otherwise. You may authorize us to share information with a family member, another provider, an employer, or another person you designate. We will not confirm your participation in substance use disorder treatment to others unless Part 2 and other applicable law permit it.</p>
+        <p>Uses or disclosures of separately maintained psychotherapy notes or substance use disorder counseling notes generally require specific, separate written authorization or consent, except in limited circumstances permitted by law. A general TPO consent does not authorize disclosure of separately maintained Part 2 counseling notes. Marketing uses of health information and the sale of health information require written authorization when required under HIPAA; Part 2 consent and New Mexico confidentiality requirements apply as appropriate.</p>
+
+        <h3>Revoking consent</h3>
+        <p>You may revoke a written consent or authorization prospectively by contacting the Privacy Officer in writing. Revocation generally does not undo disclosures already made or actions already taken in reliance on the consent. Certain consents for criminal justice referrals may have lawful limits on when they can be revoked under 42 CFR § 2.35; we will explain any such limits in the consent itself.</p>
+
+        <h3>Fundraising communications</h3>
+        <p>You may decline fundraising communications. Before using or disclosing Part 2 records for fundraising for our program, we must give you a clear, advance opportunity to elect not to receive such communications. You may also opt out of any permitted HIPAA fundraising communications by contacting the Privacy Officer. Your choice will not affect your treatment or payment for services. Sharing information with a separate fundraising organization must independently satisfy applicable confidentiality and consent requirements.</p>
+
+        <h2 id="disclosures">How We May Use and Disclose Health Information</h2>
+        <p>The examples below describe permitted categories, not unrestricted permission to release your records. HIPAA generally allows certain uses and disclosures without authorization; Part 2 and New Mexico law may require consent or impose additional conditions. We apply the stricter applicable protections in every category below.</p>
+
         <h3>Treatment</h3>
-        <p>We may use and disclose your health information to provide, coordinate, or manage your treatment and related services. This includes coordination of care with other healthcare providers.</p>
-        <p><strong>Example:</strong> We may share information with your primary care physician or psychiatrist to coordinate comprehensive care.</p>
+        <p>We may use information to assess your needs, plan treatment, coordinate care, and communicate with professionals involved in your treatment, when authorized by law. For Part 2 records, external treatment disclosures generally require a valid consent unless a Part 2 exception applies. Example: With the necessary consent, we may coordinate care with your primary care physician.</p>
 
         <h3>Payment</h3>
-        <p>We may use and disclose your health information to obtain payment for services we provide. This includes billing and collections activities.</p>
-        <p><strong>Example:</strong> We may submit claims to your health insurance company containing information about your diagnosis and treatment.</p>
+        <p>When permitted, information may be used to verify coverage, seek authorization, submit claims, and collect payment. Example: With the consent required for Part 2 records, we may provide information to your insurer so that it can determine coverage and payment.</p>
 
-        <h3>Healthcare Operations</h3>
-        <p>We may use and disclose your health information for healthcare operations, including quality improvement, staff training, business planning, and compliance activities.</p>
-        <p><strong>Example:</strong> We may use your information to assess treatment effectiveness or train staff members.</p>
+        <h3>Health care operations and service providers</h3>
+        <p>We may use information as permitted to manage our services, improve the quality of care, train staff, conduct compliance activities, and administer our practice. Necessary sharing within the program and with an entity having direct administrative control is permitted under Part 2 when the legal conditions are satisfied. Contractors may receive information as needed to perform qualifying services under appropriate written business associate and/or qualified service organization agreements. Other disclosures of Part 2 records for operations generally require consent unless an exception applies. Example: An authorized billing service may process a claim subject to applicable safeguards.</p>
 
-        <h3>Disclosures Required or Permitted by Law</h3>
-        <p>We may use or disclose your health information when required or permitted by law, including:</p>
+        <h3>Limited disclosures without consent</h3>
+        <p>Part 2 allows certain narrowly defined uses or disclosures without your consent. When other laws impose additional limits, those limits also apply. Examples include:</p>
         <ul>
-          <li>When required by court order, subpoena, or other legal process</li>
-          <li>To public health authorities for disease prevention and reporting</li>
-          <li>To report suspected abuse, neglect, or domestic violence when required by law</li>
-          <li>To health oversight agencies for authorized investigations and audits</li>
-          <li>For law enforcement purposes in specific circumstances</li>
-          <li>To prevent or lessen a serious and imminent threat to health or safety</li>
-          <li>For workers' compensation and similar programs</li>
+          <li><strong>Medical emergencies and certain medication safety situations:</strong> Necessary information may be provided to medical personnel during a genuine medical emergency when prior informed consent cannot be obtained; limited disclosures to the FDA are also permitted in qualifying product-safety circumstances.</li>
+          <li><strong>Public health:</strong> Part 2 records may be shared with public health authorities without consent when the information has been de-identified in accordance with HIPAA. We do not release identifying Part 2 information for ordinary public health purposes unless authorized by an applicable Part 2 provision.</li>
+          <li><strong>Mandated reports of suspected child abuse or neglect:</strong> We may make reports to the appropriate authorities as required or permitted by law. The underlying Part 2 treatment record remains protected.</li>
+          <li><strong>Crime on program premises or against program personnel:</strong> Qualifying reports concerning a crime or threatened crime may be made to law enforcement as permitted by Part 2, limited to information necessary for the report.</li>
+          <li><strong>Scientific research:</strong> Information may be used or disclosed for qualifying research when required safeguards, approvals, and confidentiality conditions are met. Published research must not identify patients.</li>
+          <li><strong>Audits and program evaluations:</strong> Qualifying auditors, evaluators, and oversight bodies may access records under applicable Part 2 restrictions, including restrictions on further sharing and use against patients.</li>
+          <li><strong>Cause-of-death inquiries:</strong> Information concerning a deceased patient may be disclosed under the specific Part 2 exception for laws collecting vital statistics or permitting inquiry into cause of death.</li>
+          <li><strong>Compliance and court orders:</strong> We may disclose information to federal officials as required by applicable privacy enforcement law, or pursuant to a legally sufficient Part 2 court order and accompanying legal mandate. Additional legal protections are described below.</li>
         </ul>
 
-        <h2>Your Rights Regarding Your Health Information</h2>
+        <h3>Other disclosures under HIPAA</h3>
+        <p>For information not subject to Part 2 or stricter state restrictions, HIPAA may also permit or require limited disclosures for public health and product safety; reporting abuse, neglect, or domestic violence; preventing a serious and imminent threat; oversight and investigations; legally authorized research; organ or tissue donation; coroners, medical examiners and funeral directors; workers' compensation; law enforcement; specialized government functions; and judicial or administrative proceedings. For example, an appropriate agency may receive information needed for a legally authorized investigation. Family or other people involved in your care may receive relevant information when you agree or another legal provision permits it, including certain emergency or disaster-relief circumstances. These HIPAA permissions do not override Part 2 or more protective state law.</p>
 
-        <h3>Right to Access</h3>
-        <p>You have the right to inspect and obtain a copy of your health information. To request access, submit a written request to our Privacy Officer. We may charge a reasonable fee for copying and mailing costs.</p>
+        <h2 id="legal">Special Protections for Courts, Law Enforcement and Legal Proceedings</h2>
+        <p><strong>We will not use or disclose Part 2 records, or testimony describing their contents, in civil, criminal, administrative, or legislative proceedings or investigations against you unless you provide specific written consent or a court order authorizes the disclosure in accordance with Part 2.</strong></p>
+        <p>When a court order is relied upon, the patient or the holder of the record must receive notice and an opportunity to be heard where Part 2 requires it. A Part 2 court order authorizing disclosure must also be accompanied by a subpoena or another legal mandate compelling disclosure. A subpoena, warrant, ordinary court order, or request from law enforcement alone does not remove Part 2 protections. Any consent for use against you in legal proceedings must be separate from consent for other purposes.</p>
+        <p>For treatment referred by a court, probation or parole agency, or another criminal justice entity, we may report your participation or progress only to authorized recipients for authorized purposes in accordance with valid Part 2 consent and applicable law. A general court referral does not waive confidentiality. Separate conditions apply to a qualifying criminal justice consent under 42 CFR § 2.35. Where a qualifying court order permits disclosure in proceedings concerning our program, you may not receive advance notice; you may have the right to seek a change to or challenge the order when you learn of it.</p>
 
-        <h3>Right to Amend</h3>
-        <p>You have the right to request that we amend your health information if you believe it is incorrect or incomplete. We may deny your request in certain circumstances, such as if the information was not created by us or if it is already accurate and complete.</p>
+        <h2 id="state">Additional New Mexico Protections</h2>
+        <p>New Mexico confidentiality rules may provide protections beyond HIPAA. Where applicable, NMSA 1978, § 43-1-19 and state counseling and therapy confidentiality standards (16.27.18 NMAC) require written permission for disclosure of identifiable confidential mental health or counseling information unless a specific legal exception applies. Such exceptions may include necessary treatment-related access, qualifying serious and imminent risks, and legally mandated reporting. We will not treat a state-law exception as permission to release Part 2 records if Part 2 prohibits disclosure.</p>
+        <p>Under New Mexico's Detoxification Reform Act, where applicable, records of voluntary commitment are confidential and may be divulged only under a legally authorized court order or a duly executed patient release; treatment participation is protected from use against the voluntary client in court. Federal Part 2 conditions remain applicable. New Mexico's Electronic Medical Records Act also limits disclosures of electronic health information, and may provide choices about participation in a record locator service or health information exchange. Ask the Privacy Officer about how these protections apply to your records.</p>
 
-        <h3>Right to an Accounting of Disclosures</h3>
-        <p>You have the right to receive a list of disclosures we have made of your health information, excluding disclosures for treatment, payment, healthcare operations, and certain other disclosures.</p>
-
-        <h3>Right to Request Restrictions</h3>
-        <p>You have the right to request restrictions on certain uses and disclosures of your health information. We are not required to agree to all restrictions, but if we do, we will comply unless the information is needed for emergency treatment.</p>
-
-        <h3>Right to Request Confidential Communications</h3>
-        <p>You have the right to request that we communicate with you about health matters by alternative means or at alternative locations. We will accommodate reasonable requests.</p>
-
-        <h3>Right to a Paper Copy of This Notice</h3>
-        <p>You have the right to receive a paper copy of this notice at any time, even if you have agreed to receive it electronically.</p>
-
-        <h2>Special Protections for Substance Use Disorder Records</h2>
-        <p>Information about substance use disorder treatment is protected by federal regulations (42 CFR Part 2) in addition to HIPAA. These records generally cannot be disclosed without your written consent except in specific circumstances permitted by law.</p>
-
-        <h2>Complaints</h2>
-        <p>If you believe your privacy rights have been violated, you may file a complaint with:</p>
+        <h2>Our Privacy Responsibilities</h2>
         <ul>
-          <li><strong>Desert Mountain Healing IOP Privacy Officer</strong><br>
-          3301 Southern Blvd SE, Suite 105<br>
-          Rio Rancho, NM 87124<br>
-          Phone: (505) 270-0840</li>
-          <li><strong>U.S. Department of Health and Human Services</strong><br>
+          <li>We are legally required to safeguard the privacy of protected health information and Part 2 records and provide this notice of our legal duties and practices.</li>
+          <li>We must follow the terms of the notice that is currently in effect.</li>
+          <li>We must notify affected individuals following a breach of unsecured protected health information or Part 2 records as required by law.</li>
+          <li>We limit access and disclosures as required by applicable law and maintain appropriate privacy and security safeguards.</li>
+          <li>When written permission is required, we will obtain it before using or disclosing information. You can withdraw permission as described above.</li>
+        </ul>
+        <p>For confidential requests, call our office to arrange a secure communication method. Please do not send detailed clinical or sensitive information using ordinary email or SMS.</p>
+
+        <h2 id="complaints">Complaints and Contact Information</h2>
+        <p>If you believe your privacy or security rights have been violated, you may contact our Privacy Officer by phone, email, in person, or in writing at the contact information below. Our office can assist you with filing a complaint or exercising your privacy rights.</p>
+        <div class="contact-card">
+          <h3>Sean Roberts, Privacy Officer</h3>
+          <address>
+            Desert Mountain Healing IOP LLC<br>
+            3301 Southern Blvd SE, Suite 105<br>
+            Rio Rancho, NM 87124<br>
+            Phone: <a href="tel:+15052700840">(505) 270-0840</a><br>
+            Email: <a href="mailto:sean_roberts@dmhiop.com">sean_roberts@dmhiop.com</a>
+          </address>
+        </div>
+        <p>You may also file a HIPAA or Part 2 privacy or security complaint with the Secretary of the U.S. Department of Health and Human Services through the Office for Civil Rights:</p>
+        <address class="ocr-address">
+          U.S. Department of Health and Human Services<br>
           Office for Civil Rights<br>
           200 Independence Avenue, S.W.<br>
           Washington, D.C. 20201<br>
-          Phone: 1-877-696-6775<br>
-          Website: www.hhs.gov/ocr/privacy</li>
-        </ul>
-        <p>You will not be penalized or retaliated against for filing a complaint.</p>
+          Phone: <a href="tel:+18776966775">1-877-696-6775</a><br>
+          <a href="https://www.hhs.gov/hipaa/filing-a-complaint/index.html">How to file a complaint with HHS</a>
+        </address>
+        <p><strong>We will not retaliate against you or condition your treatment on your decision to file a complaint.</strong></p>
 
         <h2>Changes to This Notice</h2>
-        <p>We reserve the right to change this notice and make the new provisions effective for all protected health information we maintain. If we make material changes, we will provide you with a revised notice.</p>
-
-        <h2>Contact Information</h2>
-        <p>If you have questions about this notice or need assistance exercising your rights, please contact our Privacy Officer:</p>
-        <p>
-          <strong>Desert Mountain Healing IOP</strong><br>
-          Privacy Officer<br>
-          3301 Southern Blvd SE, Suite 105<br>
-          Rio Rancho, NM 87124<br>
-          Phone: <a href="tel:+15052700840">(505) 270-0840</a><br>
-          Email: sean_roberts@dmhiop.com
-        </p>
+        <p>We reserve the right to revise this notice and, to the extent allowed by law, apply the revised provisions to all health information and Part 2 records we maintain, including records created or received before the change. We will promptly update and distribute the notice when material changes occur. The current notice will be prominently posted at our office and available here on our website, electronically and on paper upon request.</p>
+        <p>For information about website and administrative messaging practices, see our separate <a href="/privacy-policy">Website Privacy Policy</a>. It does not replace this notice or authorize use or disclosure of your treatment records.</p>
       </div>
     </section>
   </main>
@@ -472,9 +548,9 @@
 <div class="footer-simple">
 <p>© 2026 Desert Mountain Healing IOP, LLC. All rights reserved.</p>
 <p>
-<a href="/privacy-policy.html">Privacy Policy</a> | 
-<a href="/terms-of-service.html">Terms of Service</a> | 
-<a href="/hipaa-notice.html">HIPAA Notice</a>
+<a href="/privacy-policy">Privacy Policy</a> | 
+<a href="/terms-of-service">Terms of Service</a> | 
+<a href="/hipaa-notice">HIPAA Notice</a>
 </p>
 <p><a href="/">Return to Home</a> | <a href="/contact-us">Contact Us</a></p>
 </div>
