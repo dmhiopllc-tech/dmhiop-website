@@ -180,6 +180,394 @@
             text-decoration: underline;
         }
 
+        /* Secure Contact Form Link */
+        .contact-form {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+        }
+        .contact-form h2 { color: var(--teal-deep); margin-bottom: 1.5rem; }
+        .contact-form p { margin-bottom: 1rem; }
+        .submit-btn {
+            display: block;
+            background: #0d697b;
+            color: var(--white);
+            padding: 1rem 1.25rem;
+            border-radius: 6px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-align: center;
+            text-decoration: none;
+            overflow-wrap: anywhere;
+            transition: all 0.3s ease;
+        }
+        .submit-btn:hover { background: var(--teal-deep); box-shadow: var(--shadow); }
+        .contact-fallback { margin-top: 1rem; font-size: .95rem; }
+        .contact-fallback a { color: #0d697b; font-weight: 600; }
+
+        /* Map Section */
+        .map-section {
+            margin-top: 4rem;
+            padding: 3rem 2rem;
+            background: var(--mist);
+            border-radius: 12px;
+        }
+
+        .map-section h2 {
+            text-align: center;
+            color: var(--teal-deep);
+            margin-bottom: 2rem;
+        }
+
+        .map-container {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 450px;
+            border: 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 2rem 1rem;
+            }
+
+            .container {
+                padding: 2rem 1.5rem;
+            }
+
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .contact-form {
+                padding: 1.5rem;
+            }
+
+            .map-container iframe {
+                height: 350px;
+            }
+        }
+        dmh-viop-promo, dmh-header-nav { display: block; }
+        dmh-viop-promo { min-height: 58px; }
+        dmh-header-nav { min-height: 148px; }
+        .contact-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 22px; }
+        .contact-action { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 10px 22px; border-radius: 30px; background: white; color: #063743; font-weight: 700; text-decoration: none; }
+        .contact-action.primary { background: #ef8b22; }
+        .contact-action:hover { text-decoration: underline; }
+        a:focus-visible, button:focus-visible { outline: 3px solid #ef8b22; outline-offset: 3px; }
+        .contact-note { background: #f5fafb; padding: 14px; border-left: 4px solid #117d91; margin-bottom: 20px; font-size: .92rem; overflow-wrap: anywhere; }
+        .contact-note a, .contact-resources a, .map-directions a { color: #0d697b; font-weight: 600; }
+        .contact-resources { margin-top: 2rem; padding: 1.5rem; background: var(--mist); border-radius: 12px; }
+        .contact-resources h2 { color: var(--teal-deep); margin-bottom: 12px; }
+        .contact-resources ul { padding-left: 1.25rem; }
+        .contact-resources li { margin: 8px 0; }
+        .map-directions { text-align: center; margin: 0 0 20px; }
+        .contact-wrapper > * { min-width: 0; }
+        @media (max-width: 768px) {
+            dmh-viop-promo { min-height: 124px; }
+            dmh-header-nav { min-height: 270px; }
+            .contact-action { width: 100%; max-width: 340px; }
+            .map-section { padding: 1.5rem 1rem; margin-top: 2rem; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .info-item, .submit-btn { transition: none; }
+            .info-item:hover, .submit-btn:hover { transform: none; }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- 🎉 Virtual IOP Promo Banner Component -->
+<dmh-viop-promo></dmh-viop-promo>
+
+<!-- 🎨 V4 Header & Navigation Component -->
+<dmh-header-nav></dmh-header-nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h1>Contact Desert Mountain Healing IOP</h1>
+    <p>We're here to answer your questions and help you start your recovery journey. Reach out today—our team will respond as soon as reasonably possible.</p>
+    <div class="contact-actions">
+        <a class="contact-action primary" href="tel:+15052700840">Call (505) 270-0840</a>
+        <a class="contact-action" href="/insurance-verification">Verify Insurance</a>
+        <a class="contact-action" href="https://www.google.com/maps/dir/?api=1&amp;destination=3301+Southern+Blvd+SE+Suite+105+Rio+Rancho+NM+87124">Get Directions</a>
+    </div>
+</section>
+
+<!-- Main Content -->
+<main class="container">
+    <div class="contact-wrapper">
+        <!-- Contact Information -->
+        <div class="contact-info">
+            <h2>Get In Touch</h2>
+            
+            <div class="info-item">
+                <div class="info-icon">📍</div>
+                <div class="info-content">
+                    <h3>Our Location</h3>
+                    <p>3301 Southern Blvd SE, Suite 105<br>Rio Rancho, NM 87124</p>
+                    <p style="margin-top: 0.5rem; font-size: 0.95rem;">Convenient access from Albuquerque, Corrales, Bernalillo, and all metro communities</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">📞</div>
+                <div class="info-content">
+                    <h3>Phone</h3>
+                    <p><a href="tel:5052700840"><strong>(505) 270-0840</strong></a></p>
+                    <p style="margin-top: 0.5rem; font-size: 0.95rem;">Call or text during office hours. Please do not send sensitive information by text.</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">✉️</div>
+                <div class="info-content">
+                    <h3>Email</h3>
+                    <p><a href="mailto:sean_roberts@dmhiop.com">sean_roberts@dmhiop.com</a></p>
+                    <p style="margin-top: 0.5rem; font-size: 0.95rem;">For general inquiries only. Please do not send sensitive information by regular email.</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">🕐</div>
+                <div class="info-content">
+                    <h3>Office Hours</h3>
+                    <p><strong>Monday - Friday:</strong> 8:00 AM - 8:00 PM<br>
+                    <strong>Saturday - Sunday:</strong> Closed</p>
+                    <p style="margin-top: 0.5rem; font-size: 0.95rem; font-style: italic;">If you are experiencing an immediate medical or behavioral health emergency, call 911 or go to the nearest emergency room. For 24/7 mental health or substance-use crisis support, call or text 988.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Secure Contact Form -->
+        <div class="contact-form">
+            <h2>Send Us a Message</h2>
+            <p>Have questions about our programs, admissions or insurance? Use our secure contact form to request a callback from our team.</p>
+            <p class="contact-note">This form is for general inquiries only. Please do not include medical history, diagnoses, insurance identification numbers or other sensitive information. See our <a href="/privacy-policy">Privacy Policy</a>. This form is not monitored for emergencies.</p>
+            <a class="submit-btn" href="https://forms.formhippo.com/DesertMountainHealingIop/DMHIOPContactUsRequest" referrerpolicy="no-referrer" rel="noreferrer">Open Secure Contact Form</a>
+            <p class="contact-fallback">Prefer to speak with us directly? Call <a href="tel:+15052700840">(505) 270-0840</a>. For insurance benefits, use our <a href="/insurance-verification">Insurance Verification page</a>.</p>
+        </div>
+    </div>
+
+    <section class="contact-resources" aria-labelledby="contact-resources-heading">
+        <h2 id="contact-resources-heading">Helpful Resources Before You Contact Us</h2>
+        <ul>
+            <li><a href="/iop-benefits">Learn about intensive outpatient treatment</a></li>
+            <li><a href="/virtual-iop">Explore Virtual IOP in New Mexico</a></li>
+            <li><a href="/insurance-verification">Ask about insurance coverage</a></li>
+            <li><a href="/faq">Read frequently asked questions</a></li>
+            <li><a href="/blog">Explore recovery resources</a></li>
+        </ul>
+    </section>
+
+    <!-- Map Section -->
+    <div class="map-section">
+        <h2>Visit Our Center</h2>
+        <p class="map-directions">3301 Southern Blvd SE, Suite 105, Rio Rancho, NM 87124<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=3301+Southern+Blvd+SE+Suite+105+Rio+Rancho+NM+87124">Get driving directions</a></p>
+        <div class="map-container">
+            <iframe title="Map showing Desert Mountain Healing IOP in Rio Rancho" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3258.5510109017805!2d-106.67294812426135!3d35.242545353947605!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x872271aaacd0882d%3A0x9e131d6ad954fe76!2sDesert%20Mountain%20Healing%20IOP%20LLC!5e0!3m2!1sen!2sus!4v1790009790637!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+    </div>
+</main>
+
+<!-- 🎨 V4 Footer Component -->
+<dmh-footer></dmh-footer>
+
+<!-- 🔧 Component Loader: Injects header, footer, promo banner -->
+<script src="https://dmhiop.com/components/dmh-components.js"></script>
+
+</body>
+</html><!DOCTYPE html>
+<!-- =========================================================
+     DMHIOP WEBSITE FRAMEWORK v4 + COMPONENTS
+     Desert Mountain Healing IOP
+     Contact Us Page - Component-Based Version
+========================================================= -->
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Desert Mountain Healing IOP | Rio Rancho &amp; Albuquerque, NM</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Contact Desert Mountain Healing IOP in Rio Rancho, NM. Call (505) 270-0840 for outpatient addiction treatment inquiries, admissions and insurance verification. Serving Albuquerque and nearby communities.">
+    <meta name="keywords" content="contact IOP Rio Rancho, Desert Mountain Healing contact, addiction treatment contact, IOP location Rio Rancho, substance abuse treatment contact, 3301 Southern Blvd SE, Albuquerque IOP contact, Rio Rancho treatment center">
+    <meta name="author" content="Desert Mountain Healing IOP">
+    <link rel="canonical" href="https://dmhiop.com/contact-us">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Contact Us | 3301 Southern Blvd SE, Rio Rancho | (505) 270-0840">
+    <meta property="og:description" content="Visit Desert Mountain Healing IOP at 3301 Southern Blvd SE, Rio Rancho. Serving Albuquerque area. Call (505) 270-0840 to speak with our team.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dmhiop.com/contact-us">
+    <meta property="og:image" content="https://dmhiop.com/__static/images/og/dmh-iop-og-image.png">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Desert Mountain Healing IOP">
+    
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#1ba3bd">
+    <link rel="icon" href="/__static/images/favicon/favicon.ico">
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "@id": "https://dmhiop.com/contact-us#webpage",
+    "url": "https://dmhiop.com/contact-us",
+    "name": "Contact Desert Mountain Healing IOP",
+    "mainEntity": {
+        "@type": "MedicalOrganization",
+        "name": "Desert Mountain Healing IOP",
+        "url": "https://dmhiop.com/",
+        "telephone": "+1-505-270-0840",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "3301 Southern Blvd SE, Suite 105",
+            "addressLocality": "Rio Rancho",
+            "addressRegion": "NM",
+            "postalCode": "87124",
+            "addressCountry": "US"
+        },
+        "areaServed": [
+            "Rio Rancho",
+            "Albuquerque",
+            "New Mexico"
+        ]
+    }
+}
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- 🚀 PERFORMANCE: Async font loading to prevent render blocking -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Open+Sans:wght@400;500;600;700;800&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Open+Sans:wght@400;500;600;700;800&display=swap"></noscript>
+    
+    <style>
+        /* ===== CONTACT PAGE-SPECIFIC STYLES ONLY (Header/Footer styles come from components) ===== */
+        :root {
+            --teal-deep: #063743;
+            --teal: #1ba3bd;
+            --teal-dark: #117d91;
+            --gold: #ef8b22;
+            --earth-dark: #563c34;
+            --mist: #f5fafb;
+            --white: #ffffff;
+            --text-dark: #2d3436;
+            --text-light: #636e72;
+            --shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Merriweather', serif;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--teal-deep), var(--teal-dark));
+            color: var(--white);
+            text-align: center;
+            padding: 2.5rem 1.5rem;
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            margin-bottom: 1rem;
+            color: var(--white);
+        }
+
+        .hero p {
+            font-size: clamp(1rem, 2vw, 1.25rem);
+            max-width: 700px;
+            margin: 0 auto;
+            opacity: 0.95;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        /* Contact Wrapper */
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        /* Contact Info */
+        .contact-info h2 {
+            color: var(--teal-deep);
+            margin-bottom: 2rem;
+        }
+
+        .info-item {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--mist);
+            border-radius: 12px;
+            transition: transform 0.3s ease;
+        }
+
+        .info-item:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        .info-icon {
+            font-size: 2rem;
+            flex-shrink: 0;
+        }
+
+        .info-content h3 {
+            color: var(--teal-dark);
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .info-content p {
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        .info-content a {
+            color: #0d697b;
+            overflow-wrap: anywhere;
+            text-decoration: underline;
+            font-weight: 600;
+        }
+
+        .info-content a:hover {
+            text-decoration: underline;
+        }
+
         /* Contact Form */
         .contact-form {
             background: var(--white);
