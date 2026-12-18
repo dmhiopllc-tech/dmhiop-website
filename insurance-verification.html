@@ -273,6 +273,21 @@
         .secure-note{font-size:.95rem;margin-top:1rem}
         .inline-link{color:var(--teal-dark);text-decoration:underline;font-weight:700}
         .verification-form h2{font-size:clamp(1.6rem,3vw,2.2rem)}
+
+        /* Good Faith Estimate notice */
+        .page-hero .gfe-hero-link{margin:1rem auto 0;font-size:1rem}
+        .gfe-hero-link a{color:white;text-decoration:underline;font-weight:700}
+        .gfe-hero-link a:focus-visible,.gfe-notice a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+        .gfe-notice{border-left-color:var(--gold);scroll-margin-top:11rem}
+        .gfe-notice h2{font-size:clamp(1.4rem,3vw,1.9rem);letter-spacing:-.02em}
+        .gfe-notice a{color:#0d697b;overflow-wrap:anywhere}
+        .gfe-notice ul{padding-left:1.25rem;margin:0 0 1rem;color:var(--text)}
+        .gfe-notice li{margin-bottom:.5rem}
+        .gfe-notice p:last-child{margin-bottom:0}
+        .gfe-spanish{border-top:1px solid var(--line);margin-top:1.5rem;padding-top:1.5rem}
+        @media(max-width:760px){
+          .gfe-notice{padding:1.5rem;scroll-margin-top:18rem}
+        }
     </style>
 </head>
 
@@ -287,6 +302,7 @@
     <section class="page-hero">
         <h1>🛡️ Check Your Insurance Coverage</h1>
         <p>Find out if your insurance covers IOP treatment. We'll verify your benefits and contact you within 48 business hours. Our insurance verification team is available Monday-Friday, 8:00 AM-5:00 PM Mountain Time.</p>
+        <p class="gfe-hero-link"><a href="#good-faith-estimate">Uninsured or self-pay? Learn about your right to a Good Faith Estimate.</a></p>
     </section>
 
     <main>
@@ -323,6 +339,32 @@
             <a class="submit-btn secure-link" href="https://forms.formhippo.com/DesertMountainHealingIop/DMHIOPInsuranceVerificationRequest" rel="noreferrer">Start Secure Insurance Verification</a>
             <p class="secure-note">You will continue to FormHippo to complete your request. Verification does not guarantee coverage, authorization or payment.</p>
             <p>Prefer to speak with someone? Call <a class="inline-link" href="tel:+15052700840">(505) 270-0840</a>.</p>
+        </section>
+
+        <!-- Good Faith Estimate: public, searchable notice -->
+        <section class="info-box gfe-notice" id="good-faith-estimate" aria-labelledby="gfe-title">
+            <h2 id="gfe-title">Your Right to a Good Faith Estimate</h2>
+            <p>If you do not have health insurance, or you are eligible to pay for care yourself without using insurance, federal law gives you the right to receive a written Good Faith Estimate of your expected costs for scheduled or requested health care services.</p>
+            <p>A Good Faith Estimate lists reasonably expected charges. It is not a bill, and actual charges may differ. You can request an estimate before scheduling treatment or before receiving scheduled services.</p>
+            <ul>
+                <li>If you request an estimate before scheduling, it must generally be provided within 3 business days.</li>
+                <li>If your care is scheduled 3&ndash;9 business days in advance, the estimate must generally be provided within 1 business day of scheduling.</li>
+                <li>If your care is scheduled 10 or more business days in advance, the estimate must generally be provided within 3 business days of scheduling.</li>
+                <li>If an eligible bill from the same provider is at least $400 more than that provider's estimate, you may be able to dispute the bill through the federal patient-provider dispute resolution process. You generally have 120 calendar days from the date of the initial bill to start a dispute.</li>
+            </ul>
+            <p><strong>To request a Good Faith Estimate or ask about self-pay treatment costs, call <a href="tel:+15052700840">(505) 270-0840</a>.</strong> You do not need to complete the insurance verification form to request an estimate. Contact our office if you need this information in another language or accessible format.</p>
+            <p>For more information about eligibility, estimates, and your rights, visit <a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/know-your-rights/without-insurance">CMS: Your rights when you do not have or use insurance</a>.</p>
+            <div class="gfe-spanish" lang="es">
+                <h3>Su derecho a recibir una estimación de buena fe</h3>
+                <p>Si no tiene seguro médico, o si reúne los requisitos para pagar por su cuenta sin utilizar su seguro, la ley federal le reconoce el derecho a recibir una estimación por escrito de los costos previstos de los servicios de salud programados o solicitados. La estimación no es una factura y los cargos reales pueden variar.</p>
+                <ul>
+                    <li>Si solicita una estimación antes de programar su atención, por lo general debe recibirla en un plazo de 3 días hábiles.</li>
+                    <li>Si programa su atención con una anticipación de 3 a 9 días hábiles, por lo general debe recibirla en un plazo de 1 día hábil a partir de la programación.</li>
+                    <li>Si programa su atención con una anticipación de 10 días hábiles o más, por lo general debe recibirla en un plazo de 3 días hábiles a partir de la programación.</li>
+                    <li>Si una factura que reúne los requisitos supera por $400 o más la estimación del mismo proveedor, es posible que pueda disputar la factura. Por lo general, tiene 120 días calendario desde la fecha de la factura inicial para iniciar una disputa.</li>
+                </ul>
+                <p><strong>Para solicitar una estimación de buena fe o preguntar por los costos del tratamiento por cuenta propia, llame al <a href="tel:+15052700840">(505) 270-0840</a>.</strong> No necesita completar el formulario de verificación de seguro para solicitar una estimación. Si necesita información en otro idioma o formato accesible, comuníquese con nuestra oficina.</p>
+            </div>
         </section>
 
         <div class="info-box reveal">
